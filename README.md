@@ -51,7 +51,6 @@ Structured AI output. Validated data is passed to Gemini, which returns a study 
 
 Graceful fallback. A fallback generator is intended to keep study plans available during AI service delays or outages.
 
-Project Structure
 Nolrise/
 ├── backend/
 │   └── app/
@@ -64,6 +63,5 @@ Nolrise/
 ├── requirements.txt
 ├── .gitignore
 └── ...
-License
 
 This project is proprietary and currently unlicensed. All rights reserved.
